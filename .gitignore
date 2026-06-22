@@ -1,0 +1,18 @@
+# Environments & Credentials
+.env
+.env.local
+.env.*.local
+
+# Python cache & compiled code
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# Project-specific local files
+vectorstore/
+data/pdfs/
+eval_report.json
